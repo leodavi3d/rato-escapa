@@ -54,27 +54,37 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
+[node name="ColorRect" type="ColorRect" parent="AboutPanel" unique_id=1246805558]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.11858147, 0.11858135, 0.11858145, 1)
+
 [node name="RichTextLabel" type="RichTextLabel" parent="AboutPanel" unique_id=1558193778]
 layout_mode = 0
 offset_left = 92.0
 offset_top = 133.0
 offset_right = 793.0
-offset_bottom = 707.0
-theme_override_colors/default_color = Color(0, 0, 0, 1)
+offset_bottom = 743.0
+theme_override_colors/default_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/normal_font_size = 21
 bbcode_enabled = true
-text = "\"Rato Escapa\" é um jogo grid-based de puzzle desenvolvido na Godot Engine 4. Projeto idealizado a partir do exercício de lógica no PDF da aula 1 de Programação de Jogos 2d, professor André Brazil, CST Jogos Digitais, IFRJ Campus Paulo de Frontin, onde declaramos a posição X e Y do rato para que ele pegue o queijo e escape do calabouço antes de ser pego pelo gato.
+text = "\"Rato Escapa\" é um jogo grid-based de puzzle desenvolvido durante o 1º período do CST em Jogos Digitais, IFRJ Campus Paulo de Frontin, a partir do exercício de lógica de programação, página 23 do PDF da Aula 1 de \"Programação de Jogos 2D\" com o professor André Brazil, um desafio onde declara-se a posição X e Y do rato para que ele pegue os queijos e escape do calabouço antes de ser capturado pelo gato.
 
-* **Engine:** Godot 4.x
-* **Linguagem:** GDScript
-* **Arte:** Imagem do exercício / Adobe Photoshop / Gemini 
-* **Level Design:** ChatGPT/Gemini para elaboração da matemática vetorial.
+* *Engine:* Godot 4.7.1
+* *Linguagem:* GDScript
+* *Arte:* Imagem do exercício / Adobe Photoshop / Gemini 
+* *Level Design:* ChatGPT/Gemini para elaboração da matemática vetorial, segurança de matriz e separação de Eixos:
 
 Músicas: 
-Press Play, Panda Beats
-Castle Dash, Panda Beats
+Press Play - Panda Beats
+Castle Dash - Panda Beats
 
-FX: pixabay"
+FX: pixabay
+                                           Pressione Enter para reiniciar."
 vertical_alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="AboutPanel" unique_id=1091588178]
@@ -97,7 +107,7 @@ offset_left = 664.0
 offset_top = 52.0
 offset_right = 1460.0
 offset_bottom = 395.0
-theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_colors/default_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/normal_font_size = 50
 bbcode_enabled = true
 text = "SOBRE O JOGO"

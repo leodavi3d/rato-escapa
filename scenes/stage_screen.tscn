@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bgwjjjn4k8xh0" path="res://scripts/stage_screen.gd" id="1_c65nx"]
 [ext_resource type="FontFile" uid="uid://b6ddkkx4eyhc6" path="res://assets/fonts/itc-machine.otf" id="2_aco3y"]
 [ext_resource type="AudioStream" uid="uid://kbjdtfpdy5fb" path="res://assets/musics/snd_1_1_Jingle_cartoon_music-cartoon-game-upgrade-494470.mp3" id="3_ua48l"]
+[ext_resource type="Texture2D" uid="uid://crpyvnnh04w4f" path="res://assets/sprites/spr_setas.png" id="4_aco3y"]
 
 [node name="Control" type="Control" unique_id=1162187900]
 layout_mode = 3
@@ -42,5 +43,14 @@ stream = ExtResource("3_ua48l")
 [node name="TimerCena" type="Timer" parent="." unique_id=1845821026]
 wait_time = 4.0
 one_shot = true
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=228195367]
+layout_mode = 0
+offset_left = 817.8333
+offset_top = 571.0
+offset_right = 924.1666
+offset_bottom = 643.0
+texture = ExtResource("4_aco3y")
+expand_mode = 1
 
 [connection signal="timeout" from="TimerCena" to="." method="_on_timer_cena_timeout"]
