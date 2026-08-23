@@ -3,15 +3,57 @@
 [ext_resource type="Texture2D" uid="uid://do3q7gtcqaulv" path="res://assets/sprites/spr_bg.png" id="1_gmbfh"]
 [ext_resource type="Script" uid="uid://sbsulkqqfwop" path="res://scripts/rato.gd" id="2_6611d"]
 [ext_resource type="Texture2D" uid="uid://dhurqyvvw5t4y" path="res://assets/sprites/spr_door_opened.png" id="3_nilck"]
-[ext_resource type="Texture2D" uid="uid://4g3624w0f8vc" path="res://assets/sprites/spr_rato.png" id="4_u6b78"]
+[ext_resource type="Texture2D" uid="uid://c1hbe2o7275tf" path="res://assets/sprites/animations/rato/spr_rato_anim_01.png" id="4_4w2go"]
+[ext_resource type="Texture2D" uid="uid://bthuos11l3rjo" path="res://assets/sprites/animations/rato/spr_rato_anim_02.png" id="5_2rxl8"]
 [ext_resource type="AudioStream" uid="uid://c647tufrras3s" path="res://assets/musics/snd_cheese_floraphonic-cute-level-up-3-189853.mp3" id="5_6611d"]
 [ext_resource type="Texture2D" uid="uid://dkw40ygcpu5ml" path="res://assets/sprites/spr_queijo.png" id="5_hexrm"]
+[ext_resource type="Texture2D" uid="uid://c1dic6dndasxa" path="res://assets/sprites/animations/rato/spr_rato_anim_03.png" id="6_8a73h"]
 [ext_resource type="Script" uid="uid://ysfuk5r3q5xs" path="res://scripts/gato.gd" id="6_d1phx"]
 [ext_resource type="AudioStream" uid="uid://bnifhhxcqio4r" path="res://assets/musics/snd_win_pw23check-winning-218995.mp3" id="6_nilck"]
+[ext_resource type="Texture2D" uid="uid://c0asjaa8x4q8o" path="res://assets/sprites/animations/rato/spr_rato_anim_04.png" id="7_cyf7t"]
 [ext_resource type="Texture2D" uid="uid://2xujw7j42a73" path="res://assets/sprites/spr_gato.png" id="7_llqcq"]
 [ext_resource type="AudioStream" uid="uid://6b1c70hqyimb" path="res://assets/musics/snd_game_over_phatphrogstudio-defeat-outros-game-sounds-collection-477823.mp3" id="7_u6b78"]
 [ext_resource type="Texture2D" uid="uid://bdfa8lrv88hff" path="res://assets/sprites/spr_door_closed.png" id="8_d8dix"]
+[ext_resource type="Texture2D" uid="uid://bx3b2o8jaypdo" path="res://assets/sprites/animations/rato/spr_rato_anim_05.png" id="8_o61cv"]
 [ext_resource type="AudioStream" uid="uid://bclud8uwwu7oj" path="res://assets/musics/msc_1_1_Press Play_Panda Beats.mp3" id="9_8bxuh"]
+[ext_resource type="Texture2D" uid="uid://nmwhdvkwcyi1" path="res://assets/sprites/animations/rato/spr_rato_anim_06.png" id="9_nix07"]
+[ext_resource type="Texture2D" uid="uid://ckk2di1xc16ip" path="res://assets/sprites/animations/rato/spr_rato_anim_07.png" id="10_i8xyq"]
+[ext_resource type="Texture2D" uid="uid://by8bv8ebpq121" path="res://assets/sprites/animations/rato/spr_rato_anim_08.png" id="11_pahs2"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_htaas"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_4w2go")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2rxl8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_8a73h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_cyf7t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_o61cv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_nix07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_i8xyq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_pahs2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_4w2go")
+}],
+"loop": 0,
+"name": &"walk",
+"speed": 24.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_216sk"]
 size = Vector2(41.415928, 23.097345)
@@ -35,9 +77,10 @@ centered = false
 script = ExtResource("2_6611d")
 textura_porta_aberta = ExtResource("3_nilck")
 
-[node name="Sprite2D" type="Sprite2D" parent="Rato" unique_id=1460916317]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="Rato" unique_id=219369008]
 scale = Vector2(0.26190478, 0.26190478)
-texture = ExtResource("4_u6b78")
+sprite_frames = SubResource("SpriteFrames_htaas")
+animation = &"walk"
 offset = Vector2(-40, -120)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Rato" unique_id=1215771179]

@@ -54,7 +54,7 @@ var paredes: Array[Vector2] = [
 	Vector2(550, 600), Vector2(575, 600), Vector2(600, 600),
 	]
 
-@onready var sprite: Sprite2D = $Sprite2D
+@onready var sprite: AnimatedSprite2D = $Sprite2D
 
 func _ready() -> void:
 	# O rato nasce virado para a esquerda e a cena o coloca na posição correta
@@ -85,6 +85,7 @@ func tentar_mover(alvo_x: int, alvo_y: int, espelhar: bool ) -> void:
 		ratox = alvo_x
 		ratoy = alvo_y
 		sprite.flip_h = espelhar        
+		sprite.play("walk") # Gatilho que dispara os 8 frames pré-renderizados
 		atualizar_posicao_visual()
 		imprimir_status()
 
