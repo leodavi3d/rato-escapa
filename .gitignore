@@ -6,8 +6,11 @@ logs/
 
 # Exported games (Builds)
 export_presets.cfg
+*.apk
+*.aab
 /builds/
 /exports/
+/release/
 
 # OS/Editor specific
 .DS_Store
