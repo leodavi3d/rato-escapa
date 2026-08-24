@@ -4,7 +4,6 @@ extends Control
 @onready var BGVitoria: TextureRect = $BGVitoria
 @onready var escapou_label: Label = $EscapouLabel
 
-
 func _ready() -> void:
 	await get_tree().create_timer(5.0).timeout	
 	var tween: Tween = create_tween()

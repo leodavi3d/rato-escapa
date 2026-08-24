@@ -7,11 +7,9 @@ extends Control
 
 @onready var timer_pisca: Timer = $TimerPisca
 
-# Variável de estado: o jogador só pode apertar start quando essa variável virar 'true'
 var pode_iniciar: bool = false
 
 func _ready() -> void:
-	# Quando a cena nascer, mandamos o AnimationPlayer rodar a timeline chamada "abertura"
 	animacao.play("abertura")
 
 	if not MusicaTema.playing:
@@ -32,7 +30,6 @@ func _unhandled_input(event: InputEvent) -> void:
 		MusicaTema.stop()
 		await get_tree().create_timer(1.0).timeout
 		get_tree().change_scene_to_file("res://scenes/stage_screen.tscn")
-
 	
 func _on_timer_pisca_timeout() -> void:
 	if press_start_label.modulate.a == 0.0:

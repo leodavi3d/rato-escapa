@@ -3,8 +3,7 @@ extends Control
 @onready var jingle: AudioStreamPlayer = $Jingle
 @onready var timer_cena: Timer = $TimerCena
 
-func _ready() -> void:
-	# Assim que a cena nasce, a melodia toca e o relógio começa a contar
+func _ready() -> void:	
 	jingle.play()
 	timer_cena.start()
 

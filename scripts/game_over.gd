@@ -9,7 +9,6 @@ func _ready() -> void:
 	var tween: Tween = create_tween()
 	tween.tween_property(game_over_label, "modulate:a", 1.0, 4.0)
 
-
 func _on_timer_voz_timeout() -> void:
 	voz_game_over.play()
 

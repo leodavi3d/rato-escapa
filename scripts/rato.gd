@@ -2,11 +2,7 @@ extends Area2D
 
 const PASSO_LOGICO_X: int = 25 
 const PASSO_LOGICO_Y: int = 50 
-
-# O tamanho real do quadrado na tela (50x50 pixels)
-const PASSO_VISUAL_PX: int = 50 
-
-# A "gordura" da borda vermelha (1 quadrado à esquerda, 1 no topo)
+const PASSO_VISUAL_PX: int = 50
 const OFFSET_X: int = 50
 const OFFSET_Y: int = 50
 
@@ -56,8 +52,7 @@ var paredes: Array[Vector2] = [
 
 @onready var sprite: AnimatedSprite2D = $Sprite2D
 
-func _ready() -> void:
-	# O rato nasce virado para a esquerda e a cena o coloca na posição correta
+func _ready() -> void:	
 	sprite.flip_h = true
 	atualizar_posicao_visual()
 	imprimir_status()
@@ -66,19 +61,16 @@ func tentar_mover(alvo_x: int, alvo_y: int, espelhar: bool ) -> void:
 
 	if vivo == false:
 		return
-
-	# 1. CERCA ELÉTRICA COM PASSE VIP PARA A PORTA
+	
 	if alvo_x == -25 and alvo_y == 350:
 		if score < 4:
 			return # Porta trancada
 	elif alvo_x < 0 or alvo_x > 800:
-		return # Bateu na lateral do mapa
-
-	# Limite de Cima e Baixo (Continua normal)
+		return 
+	
 	if alvo_y < 0 or alvo_y > 600:
 		return
-
-	# 2. (Obstáculos Internos)
+	
 	var destino = Vector2(alvo_x, alvo_y)
 
 	if not paredes.has(destino):
@@ -89,12 +81,10 @@ func tentar_mover(alvo_x: int, alvo_y: int, espelhar: bool ) -> void:
 		atualizar_posicao_visual()
 		imprimir_status()
 
-func _unhandled_input(event: InputEvent) -> void:
-	# Filtro de hardware: ignora comandos duplicados de segurar a tecla
+func _unhandled_input(event: InputEvent) -> void:	
 	if not event.is_pressed() or event.is_echo():
-		return
+		return	
 	
-	# Manipulamos APENAS as variáveis lógicas, ignorando os pixels por enquanto
 	if event.is_action_pressed("ui_right"):
 		tentar_mover(ratox + PASSO_LOGICO_X, ratoy, false)		
 		
@@ -107,9 +97,6 @@ func _unhandled_input(event: InputEvent) -> void:
 	elif event.is_action_pressed("ui_up"):
 		tentar_mover(ratox, ratoy - PASSO_LOGICO_Y, sprite.flip_h)
 
-# -------------------------------------------------------------
-# 3. TRADUTOR: LÓGICA PARA TELA (O Motor Gráfico)
-# -------------------------------------------------------------
 func atualizar_posicao_visual() -> void:
 
 	var colunas_x: int = ratox / PASSO_LOGICO_X
