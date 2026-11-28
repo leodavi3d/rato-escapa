@@ -16,8 +16,7 @@ func _ready() -> void:
 	if not MusicaTema.playing:
 		MusicaTema.play()
 
-func liberar_start() -> void:
-	print("GATILHO FUNCIONOU! O Start está liberado.")
+func liberar_start() -> void:	
 	pode_iniciar = true
 	timer_pisca.start()
 
