@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="Rato_Escapa"
+config/version="1.2.0"
 run/main_scene="uid://b5uhstkepk2f7"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
@@ -24,7 +25,6 @@ MusicaTema="*uid://sgb8gcxf0cs4"
 window/size/viewport_width=1750
 window/size/viewport_height=800
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
 
 [physics]
 

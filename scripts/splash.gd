@@ -10,13 +10,13 @@ extends Control
 var pode_iniciar: bool = false
 
 func _ready() -> void:
-	animacao.play("abertura")
-
+	get_window().title = "RATO ESCAPA | Developed by @leodavi3d | IFRJ 2026.2"	
+	animacao.play("abertura")	
+	
 	if not MusicaTema.playing:
 		MusicaTema.play()
 
-func liberar_start() -> void:
-	print("GATILHO FUNCIONOU! O Start está liberado.")
+func liberar_start() -> void:	
 	pode_iniciar = true
 	timer_pisca.start()
 
