@@ -10,8 +10,9 @@ extends Control
 var pode_iniciar: bool = false
 
 func _ready() -> void:
-	animacao.play("abertura")
-
+	get_window().title = "RATO ESCAPA | Developed by @leodavi3d | IFRJ 2026.2"	
+	animacao.play("abertura")	
+	
 	if not MusicaTema.playing:
 		MusicaTema.play()
 
