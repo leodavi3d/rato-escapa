@@ -24,7 +24,6 @@ MusicaTema="*uid://sgb8gcxf0cs4"
 window/size/viewport_width=1750
 window/size/viewport_height=800
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
 
 [physics]
 
