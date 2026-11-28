@@ -16,3 +16,21 @@ export_presets.cfg
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Arquivos temporarios
+*.tmp
+*.bak
+*.log
+
+# Executaveis e pacotes de distribuicao
+*.exe
+*.zip
+
+# Recursos antigos arquivados localmente
+/assets/sprites/_old/
+
+# Metadados de importacao da exportacao Web
+/docs/**/*.import
+
+# Arquivos do Windows
+desktop.ini
