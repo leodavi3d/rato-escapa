@@ -1,3 +1,7 @@
+# Changelog
+
+**Engine de desenvolvimento (referência histórica informada pelo autor):** Godot `v4.7.1.stable.official [a13da4feb]`.
+
 ## [1.2.0] - 2026-11-28
 
 ### Adicionado
