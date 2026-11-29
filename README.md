@@ -1,6 +1,6 @@
 # Rato Escapa
 
-![Godot](https://img.shields.io/badge/Godot-4.7-478CBF?logo=godotengine&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-v4.7.1.stable.official%20%5Ba13da4feb%5D-478CBF?logo=godotengine&logoColor=white)
 ![GDScript](https://img.shields.io/badge/GDScript-2D-555555)
 ![Plataformas](https://img.shields.io/badge/Plataformas-Web%20%7C%20Windows-0078D4)
 ![Projeto](https://img.shields.io/badge/Projeto-Acad%C3%AAmico-555555)
@@ -70,7 +70,7 @@ Baixe [RatoEscapa-v1.1.0-Windows.zip](https://github.com/leodavi3d/rato-escapa/r
    git clone https://github.com/leodavi3d/rato-escapa.git
    ```
 
-2. Abra o arquivo `project.godot` no Godot Project Manager (o projeto atual declara a versão 4.7).
+2. Utilize o Godot `v4.7.1.stable.official [a13da4feb]`, a build de desenvolvimento informada pelo autor, e abra o arquivo `project.godot` no Project Manager. O campo `config/features` declara a família de compatibilidade `4.7`.
 3. Aguarde a importação dos recursos e pressione `F5`.
 
 A pasta `docs/` contém a exportação web. Para atualizar essa versão, utilize um preset de exportação Web compatível com o navegador e preserve os arquivos gerados pela engine.
@@ -97,7 +97,7 @@ Projeto inspirado no exercício de lógica de programação da página 23 do PDF
 - **Instituição:** IFRJ — Campus Engenheiro Paulo de Frontin
 - **Curso:** Tecnologia em Jogos Digitais
 - **Período:** 1º período — 2026.2
-- **Tecnologias:** Godot, GDScript, Adobe Photoshop, Git e GitHub
+- **Tecnologias:** Godot `v4.7.1.stable.official [a13da4feb]`, GDScript, Adobe Photoshop, Git e GitHub
 
 ## Autor e créditos
 
